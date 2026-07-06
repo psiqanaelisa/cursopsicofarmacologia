@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psicofarmacologia Essencial para Psicólogos — Drª Ana Elisa Simonetti</title>
+<meta name="description" content="O curso que ensina psicólogos a entender, monitorar e integrar a farmacoterapia no trabalho clínico. Com base científica, sem pseudociência.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & BASE ──────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --forest:   #314A38;
+  --forest-dk:#1C2B20;
+  --forest-lt:#4A6B53;
+  --cream:    #EFE4CB;
+  --cream-lt: #F8F3EA;
+  --brown:    #A07850;
+  --brown-lt: #C4A882;
+  --brown-dk: #7A5C38;
+  --red:      #C0392B;
+  --dark:     #1A1A1A;
+  --mid:      #4A4A4A;
+  --muted:    #888;
+  --border:   rgba(160,120,80,0.2);
+  --ff-display: 'EB Garamond', Georgia, serif;
+  --ff-body:    'Inter', system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--ff-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--dark);
+  background: var(--cream-lt);
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ── UTILITIES ─────────────────────────────────────────────── */
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.container--narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+/* ── NAVIGATION ────────────────────────────────────────────── */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(28,43,32,0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(239,228,203,0.1);
+  padding: 14px 0;
+}
+.nav__inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 1080px; margin: 0 auto; padding: 0 24px;
+}
+.nav__logo {
+  font-family: var(--ff-display);
+  font-size: 1rem;
+  color: var(--cream);
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+}
+.nav__logo span { display: block; font-size: 0.7rem; color: var(--brown-lt); font-family: var(--ff-body); font-weight: 300; letter-spacing: 0.08em; text-transform: uppercase; }
+.nav__cta {
+  background: var(--brown);
+  color: var(--cream);
+  padding: 9px 22px;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+.nav__cta:hover { background: var(--brown-dk); }
+
+/* ── HERO ──────────────────────────────────────────────────── */
+.hero {
+  background: var(--forest-dk);
+  padding: 140px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 70% 40%, rgba(160,120,80,0.12) 0%, transparent 60%),
+              radial-gradient(ellipse at 20% 80%, rgba(74,107,83,0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+.hero__eyebrow {
+  display: inline-block;
+  font-family: var(--ff-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brown-lt);
+  border: 1px solid rgba(196,168,130,0.3);
+  padding: 5px 14px;
+  border-radius: 2px;
+  margin-bottom: 28px;
+}
+.hero__title {
+  font-family: var(--ff-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 500;
+  color: var(--cream);
+  line-height: 1.15;
+  max-width: 720px;
+  margin-bottom: 24px;
+  letter-spacing: -0.01em;
+}
+.hero__title em {
+  font-style: italic;
+  color: var(--brown-lt);
+}
+.hero__sub {
+  font-size: 1.05rem;
+  color: rgba(239,228,203,0.72);
+  max-width: 580px;
+  margin-bottom: 48px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+.hero__actions { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 32px;
+  border-radius: 4px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+.btn--primary {
+  background: var(--brown);
+  color: var(--cream);
+}
+.btn--primary:hover { background: var(--brown-dk); transform: translateY(-1px); }
+.btn--ghost {
+  background: transparent;
+  color: var(--cream);
+  border: 1px solid rgba(239,228,203,0.3);
+}
+.btn--ghost:hover { border-color: rgba(239,228,203,0.6); }
+.hero__badges {
+  display: flex; gap: 32px; margin-top: 56px; padding-top: 40px;
+  border-top: 1px solid rgba(239,228,203,0.1);
+  flex-wrap: wrap;
+}
+.hero__badge { color: rgba(239,228,203,0.6); font-size: 0.82rem; display: flex; align-items: center; gap: 8px; }
+.hero__badge strong { color: var(--cream); font-weight: 500; }
+
+/* ── SECTION HEADERS ────────────────────────────────────────── */
+.sec-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest);
+  margin-bottom: 12px;
+}
+.sec-title {
+  font-family: var(--ff-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--dark);
+  letter-spacing: -0.01em;
+}
+.sec-title em { font-style: italic; color: var(--brown); }
+.sec-sub {
+  font-size: 1rem;
+  color: var(--mid);
+  line-height: 1.7;
+  font-weight: 300;
+  max-width: 560px;
+}
+
+/* ── PAIN SECTION ──────────────────────────────────────────── */
+.pain {
+  padding: 100px 0;
+  background: var(--cream-lt);
+}
+.pain__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-top: 56px;
+}
+.pain__list { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+.pain__item {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 20px 24px;
+  background: white;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--brown);
+  border-radius: 2px;
+}
+.pain__icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 2px; }
+.pain__item p { font-size: 0.95rem; color: var(--mid); line-height: 1.6; }
+.pain__item strong { color: var(--dark); font-weight: 500; display: block; margin-bottom: 4px; }
+.pain__callout {
+  background: var(--forest-dk);
+  border-radius: 6px;
+  padding: 48px 40px;
+  color: var(--cream);
+}
+.pain__callout-quote {
+  font-family: var(--ff-display);
+  font-size: 1.4rem;
+  font-style: italic;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  color: var(--cream);
+}
+.pain__callout-sub { font-size: 0.88rem; color: rgba(239,228,203,0.6); line-height: 1.6; }
+
+/* ── INSTRUCTOR ─────────────────────────────────────────────── */
+.instructor {
+  padding: 100px 0;
+  background: var(--cream);
+}
+.instructor__inner {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 64px;
+  align-items: start;
+}
+.instructor__photo-wrap {
+  position: relative;
+}
+.instructor__photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--forest);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+}
+.instructor__photo-placeholder {
+  font-family: var(--ff-display);
+  font-size: 5rem;
+  color: rgba(239,228,203,0.3);
+  line-height: 1;
+}
+.instructor__photo img { width: 100%; height: 100%; object-fit: cover; }
+.instructor__badge {
+  position: absolute; bottom: -16px; right: -16px;
+  background: var(--brown);
+  color: var(--cream);
+  padding: 12px 18px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+}
+.instructor__content { padding-top: 8px; }
+.instructor__name {
+  font-family: var(--ff-display);
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+.instructor__title { font-size: 0.88rem; color: var(--forest); font-weight: 500; margin-bottom: 28px; letter-spacing: 0.02em; }
+.instructor__bio { font-size: 0.97rem; color: var(--mid); line-height: 1.75; margin-bottom: 32px; }
+.instructor__credentials { display: flex; flex-direction: column; gap: 10px; }
+.instructor__cred {
+  display: flex; gap: 12px; align-items: flex-start;
+  font-size: 0.88rem; color: var(--mid);
+}
+.instructor__cred::before {
+  content: '';
+  display: block; width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--brown);
+  flex-shrink: 0; margin-top: 7px;
+}
+
+/* ── CURRICULUM (SIGNATURE ELEMENT) ────────────────────────── */
+.curriculum {
+  padding: 100px 0;
+  background: var(--forest-dk);
+}
+.curriculum .sec-label { color: var(--brown-lt); }
+.curriculum .sec-title { color: var(--cream); }
+.curriculum .sec-sub { color: rgba(239,228,203,0.6); }
+
+.curriculum__timeline {
+  margin-top: 64px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.curriculum__timeline::before {
+  content: '';
+  position: absolute;
+  left: 28px; top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--forest-lt), rgba(74,107,83,0.1));
+}
+.aula {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 0 28px;
+  padding: 0 0 8px;
+  position: relative;
+  cursor: pointer;
+}
+.aula__num {
+  display: flex; align-items: flex-start; justify-content: center;
+  padding-top: 24px;
+  position: relative; z-index: 1;
+}
+.aula__dot {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: var(--forest-lt);
+  border: 2px solid var(--forest-dk);
+  transition: all 0.25s;
+  flex-shrink: 0;
+}
+.aula:hover .aula__dot,
+.aula.is-open .aula__dot {
+  background: var(--brown);
+  transform: scale(1.3);
+  box-shadow: 0 0 0 4px rgba(160,120,80,0.2);
+}
+.aula__body {
+  padding: 20px 0 20px 4px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.aula:last-child .aula__body { border-bottom: none; }
+.aula__header {
+  display: flex; align-items: center; gap: 16px; justify-content: space-between;
+}
+.aula__label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brown-lt);
+  opacity: 0.7;
+}
+.aula__title {
+  font-family: var(--ff-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--cream);
+  margin: 6px 0;
+  transition: color 0.2s;
+}
+.aula:hover .aula__title { color: var(--brown-lt); }
+.aula__toggle {
+  color: rgba(239,228,203,0.3);
+  font-size: 1.2rem;
+  transition: transform 0.25s, color 0.2s;
+  flex-shrink: 0;
+  line-height: 1;
+  padding: 4px;
+}
+.aula.is-open .aula__toggle {
+  transform: rotate(45deg);
+  color: var(--brown-lt);
+}
+.aula__expand {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.aula.is-open .aula__expand { max-height: 400px; }
+.aula__topics {
+  padding: 16px 0 8px;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.aula__topic {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid rgba(160,120,80,0.25);
+  border-radius: 100px;
+  font-size: 0.8rem;
+  color: rgba(239,228,203,0.7);
+}
+.aula__topic::before {
+  content: '·';
+  color: var(--brown-lt);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ── FORMATS ────────────────────────────────────────────────── */
+.formats {
+  padding: 100px 0;
+  background: var(--cream-lt);
+}
+.formats__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 56px;
+}
+.format-card {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  display: flex; flex-direction: column;
+}
+.format-card--recorded { background: white; }
+.format-card--live { background: var(--forest); color: var(--cream); }
+.format-card__badge {
+  padding: 8px 20px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.format-card--recorded .format-card__badge { background: var(--cream); color: var(--forest); }
+.format-card--live .format-card__badge { background: var(--brown); color: var(--cream); }
+.format-card__body { padding: 32px 32px 28px; flex: 1; }
+.format-card__title {
+  font-family: var(--ff-display);
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+.format-card--recorded .format-card__title { color: var(--dark); }
+.format-card--live .format-card__title { color: var(--cream); }
+.format-card__desc {
+  font-size: 0.93rem;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+.format-card--recorded .format-card__desc { color: var(--mid); }
+.format-card--live .format-card__desc { color: rgba(239,228,203,0.7); }
+.format-card__features { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+.format-card__feat {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 0.88rem;
+}
+.format-card--recorded .format-card__feat { color: var(--mid); }
+.format-card--live .format-card__feat { color: rgba(239,228,203,0.8); }
+.format-card__feat::before {
+  content: '✓';
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.format-card--recorded .format-card__feat::before { color: var(--forest); }
+.format-card--live .format-card__feat::before { color: var(--brown-lt); }
+.format-card__footer { padding: 24px 32px; border-top: 1px solid rgba(0,0,0,0.06); }
+.format-card--live .format-card__footer { border-top-color: rgba(255,255,255,0.1); }
+.format-card__price {
+  font-family: var(--ff-display);
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+.format-card--recorded .format-card__price { color: var(--dark); }
+.format-card--live .format-card__price { color: var(--cream); }
+.format-card__price small {
+  font-family: var(--ff-body);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.format-card--live .format-card__price small { color: rgba(239,228,203,0.5); }
+.format-card__or {
+  font-size: 0.8rem; color: var(--muted); margin-bottom: 16px;
+}
+.format-card--live .format-card__or { color: rgba(239,228,203,0.4); }
+.btn--full { width: 100%; justify-content: center; }
+.btn--forest { background: var(--forest); color: var(--cream); }
+.btn--forest:hover { background: var(--forest-lt); }
+.btn--cream { background: var(--cream); color: var(--forest-dk); }
+.btn--cream:hover { background: #f5eedf; }
+.tag-destaque {
+  display: inline-block;
+  background: var(--brown);
+  color: var(--cream);
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* ── FOR WHOM ────────────────────────────────────────────────── */
+.forwhom {
+  padding: 100px 0;
+  background: var(--cream);
+}
+.forwhom__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+.forwhom__card {
+  padding: 32px 28px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+.forwhom__emoji { font-size: 1.6rem; margin-bottom: 16px; }
+.forwhom__title { font-weight: 600; font-size: 0.95rem; color: var(--dark); margin-bottom: 8px; }
+.forwhom__desc { font-size: 0.88rem; color: var(--mid); line-height: 1.6; }
+
+/* ── TESTIMONIALS ────────────────────────────────────────────── */
+.testimonials {
+  padding: 100px 0;
+  background: var(--forest-dk);
+}
+.testimonials .sec-label { color: var(--brown-lt); }
+.testimonials .sec-title { color: var(--cream); }
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+.testimonial {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 4px;
+  padding: 28px;
+}
+.testimonial__stars { color: var(--brown-lt); font-size: 0.9rem; margin-bottom: 16px; letter-spacing: 2px; }
+.testimonial__quote {
+  font-family: var(--ff-display);
+  font-size: 1rem;
+  font-style: italic;
+  color: rgba(239,228,203,0.85);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.testimonial__author { font-size: 0.8rem; color: rgba(239,228,203,0.45); }
+.testimonial__author strong { color: rgba(239,228,203,0.7); font-weight: 500; display: block; }
+.testimonials__note {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(239,228,203,0.3);
+  font-style: italic;
+}
+
+/* ── FAQ ─────────────────────────────────────────────────────── */
+.faq {
+  padding: 100px 0;
+  background: var(--cream-lt);
+}
+.faq__list { margin-top: 56px; display: flex; flex-direction: column; gap: 0; }
+.faq__item {
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+.faq__item:first-child { border-top: 1px solid var(--border); }
+.faq__question {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 22px 0;
+  gap: 24px;
+}
+.faq__q-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--dark);
+  line-height: 1.4;
+}
+.faq__icon {
+  color: var(--brown);
+  font-size: 1.2rem;
+  transition: transform 0.25s;
+  flex-shrink: 0;
+}
+.faq__item.is-open .faq__icon { transform: rotate(45deg); }
+.faq__answer {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.faq__item.is-open .faq__answer { max-height: 300px; }
+.faq__answer p {
+  padding: 0 0 24px;
+  font-size: 0.93rem;
+  color: var(--mid);
+  line-height: 1.75;
+}
+
+/* ── FINAL CTA ───────────────────────────────────────────────── */
+.final-cta {
+  padding: 120px 0;
+  background: var(--forest);
+  text-align: center;
+}
+.final-cta .sec-title { color: var(--cream); margin-bottom: 16px; }
+.final-cta .sec-sub { color: rgba(239,228,203,0.65); margin: 0 auto 48px; text-align: center; }
+.final-cta__actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* ── FOOTER ─────────────────────────────────────────────────── */
+footer {
+  background: var(--forest-dk);
+  padding: 48px 0 32px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.footer__inner {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 40px; flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.footer__brand {
+  font-family: var(--ff-display);
+  font-size: 1.1rem;
+  color: var(--cream);
+  margin-bottom: 8px;
+}
+.footer__brand-sub { font-size: 0.78rem; color: rgba(239,228,203,0.4); font-family: var(--ff-body); }
+.footer__links { display: flex; flex-direction: column; gap: 8px; }
+.footer__link { font-size: 0.82rem; color: rgba(239,228,203,0.45); transition: color 0.2s; }
+.footer__link:hover { color: var(--cream); }
+.footer__bottom {
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 0.78rem;
+  color: rgba(239,228,203,0.3);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer__legal { display: flex; gap: 24px; }
+
+/* ── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .nav__logo span { display: none; }
+  .pain__grid,
+  .instructor__inner,
+  .formats__grid,
+  .forwhom__grid,
+  .testimonials__grid { grid-template-columns: 1fr; }
+  .instructor__photo { aspect-ratio: 4/3; }
+  .instructor__badge { position: static; margin-top: 12px; display: inline-block; }
+  .hero { padding: 120px 0 72px; }
+  .hero__badges { gap: 20px; }
+  .curriculum__timeline::before { left: 20px; }
+  .aula { grid-template-columns: 40px 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" aria-label="Navegação principal">
+  <div class="nav__inner">
+    <div class="nav__logo">
+      Psicofarmacologia Essencial
+      <span>para Psicólogos · Drª Ana Elisa Simonetti</span>
+    </div>
+    <a href="#formatos" class="nav__cta">Quero me inscrever</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <span class="hero__eyebrow">Curso de extensão profissional · 8 horas</span>
+    <h1 class="hero__title">
+      O psicólogo que entende farmacologia<br>
+      não prescreve melhor —<br>
+      <em>atende melhor.</em>
+    </h1>
+    <p class="hero__sub">
+      Psicofarmacologia Essencial para Psicólogos ensina tudo o que você precisa saber
+      sobre o que seu paciente está tomando, por que foi prescrito, o que monitorar
+      na sessão e quando ligar para o psiquiatra.
+    </p>
+    <div class="hero__actions">
+      <a href="#formatos" class="btn btn--primary">Quero me inscrever</a>
+      <a href="#programa" class="btn btn--ghost">Ver o programa</a>
+    </div>
+    <div class="hero__badges">
+      <span class="hero__badge"><strong>8 horas</strong> de conteúdo</span>
+      <span class="hero__badge"><strong>7 aulas</strong> com casos clínicos</span>
+      <span class="hero__badge"><strong>Base científica</strong> · Diretrizes, livros-texto e periódicos de referência</span>
+      <span class="hero__badge"><strong>Certificado</strong> de conclusão</span>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="pain" aria-labelledby="pain-heading">
+  <div class="container">
+    <p class="sec-label">O problema</p>
+    <h2 id="pain-heading" class="sec-title" style="max-width:640px;margin-bottom:16px;">
+      Você atende pacientes que tomam psicofármacos —<br>
+      mas ninguém te ensinou como isso funciona.
+    </h2>
+    <p class="sec-sub" style="margin-bottom:0;">
+      A formação em psicologia não inclui farmacologia clínica. E quando seu paciente chega
+      com uma prescrição na mão, você precisa improvisar.
+    </p>
+    <div class="pain__grid">
+      <ul class="pain__list">
+        <li class="pain__item">
+          <span class="pain__icon">🔁</span>
+          <div>
+            <strong>Sinais de alerta que passam despercebidos</strong>
+            <p>Acatisia confundida com agitação psicótica. Síndrome de descontinuação confundida com recaída. Pseudodemência tratada como Alzheimer. O que você não reconhece, não pode comunicar.</p>
+          </div>
+        </li>
+        <li class="pain__item">
+          <span class="pain__icon">📵</span>
+          <div>
+            <strong>Comunicação fragmentada com o psiquiatra</strong>
+            <p>Você vê o paciente toda semana. O psiquiatra vê uma vez por mês. Se você não sabe o que observar, informações críticas nunca chegam a quem precisa delas.</p>
+          </div>
+        </li>
+        <li class="pain__item">
+          <span class="pain__icon">💊</span>
+          <div>
+            <strong>Pacientes que param a medicação sem avisar</strong>
+            <p>Porque "leram em um site que faz mal". Porque "estão bem". Porque "não precisam mais". E você não sabe como abordar isso com embasamento clínico.</p>
+          </div>
+        </li>
+        <li class="pain__item">
+          <span class="pain__icon">🧪</span>
+          <div>
+            <strong>Pseudociência que chega antes de você</strong>
+            <p>Cannabis para bipolar. Quelação para autismo. Florais para depressão grave. Seu paciente acredita — e você precisa de evidência para responder, não de intuição.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="pain__callout">
+        <p class="pain__callout-quote">
+          "O psicólogo é muitas vezes o único profissional que vê o paciente regularmente e conhece o contexto completo. Se ele não souber o que observar, ninguém vai saber."
+        </p>
+        <p class="pain__callout-sub">
+          Esta é a premissa do curso. Não é sobre prescrever — é sobre enxergar, reconhecer e comunicar.
+          Com base em livros-texto, diretrizes internacionais, revisões sistemáticas e periódicos como The Lancet e JAMA Psychiatry.
+          Sem pseudociência. Sem atalhos.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUTORA -->
+<section class="instructor" aria-labelledby="instructor-heading">
+  <div class="container">
+    <div class="instructor__inner">
+      <div class="instructor__photo-wrap">
+        <div class="instructor__photo">
+          <!-- Substitua pelo caminho da sua foto -->
+          <!-- <img src="foto-ana-elisa.jpg" alt="Drª Ana Elisa Simonetti"> -->
+          <span class="instructor__photo-placeholder">AE</span>
+        </div>
+        <div class="instructor__badge">
+          CRM-SC 22070<br>RQE 17502
+        </div>
+      </div>
+      <div class="instructor__content">
+        <p class="sec-label">Quem ensina</p>
+        <h2 id="instructor-heading" class="instructor__name">Drª Ana Elisa Simonetti</h2>
+        <p class="instructor__title">Médica Psiquiatra · Professora de Psiquiatria</p>
+        <p class="instructor__bio">
+          Médica psiquiatra com experiência em ambulatórios, CAPs, clínica de longa permanência e consultório particular. Professora de psiquiatria na UNESC desde 2023, com aulas teóricas e preceptoria no ambulatório. Sócia do Fiore Espaço Terapêutico em Criciúma (SC).
+        </p>
+        <p class="instructor__bio">
+          Trabalha diariamente na interface entre psiquiatria e psicologia — e sabe, na prática, o que o psicólogo precisa saber sobre farmacoterapia para que o cuidado integrado funcione de verdade.
+        </p>
+        <div class="instructor__credentials">
+          <div class="instructor__cred">Graduação em Medicina — UNISUL (2015)</div>
+          <div class="instructor__cred">Residência em Psiquiatria — UFN (2019)</div>
+          <div class="instructor__cred">Experiência em CAPs, ambulatórios e clínica de longa permanência</div>
+          <div class="instructor__cred">Professora de Psiquiatria — UNESC (desde 2023)</div>
+          <div class="instructor__cred">Sócia — Fiore Espaço Terapêutico, Criciúma (SC)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMA -->
+<section id="programa" class="curriculum" aria-labelledby="curriculum-heading">
+  <div class="container">
+    <p class="sec-label">O que você vai aprender</p>
+    <h2 id="curriculum-heading" class="sec-title">7 aulas. Do princípio ao caso clínico.</h2>
+    <p class="sec-sub" style="margin-top:12px;">
+      Clique em cada aula para ver os tópicos. A estrutura foi desenhada para o psicólogo clínico:
+      cada aula termina com "o que o psicólogo monitora" e "como comunicar ao psiquiatra".
+    </p>
+
+    <div class="curriculum__timeline">
+
+      <div class="aula" data-aula="1">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 1</p>
+              <h3 class="aula__title">Princípios Gerais da Psicofarmacologia</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">Mecanismos de ação</span>
+              <span class="aula__topic">Meia-vida e farmacocinética</span>
+              <span class="aula__topic">Tolerância e dependência</span>
+              <span class="aula__topic">Síndrome de descontinuação</span>
+              <span class="aula__topic">Genérico vs referência</span>
+              <span class="aula__topic">Papel do psicólogo na adesão</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="2">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 2</p>
+              <h3 class="aula__title">Transtornos de Humor: Farmacologia na Prática</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">TDM vs bipolar vs ajustamento</span>
+              <span class="aula__topic">Antidepressivos por perfil</span>
+              <span class="aula__topic">Por que antidepressivo isolado é perigoso no bipolar</span>
+              <span class="aula__topic">Lítio: monitoramento e evidência antisuicida</span>
+              <span class="aula__topic">Fases do tratamento</span>
+              <span class="aula__topic">Mitos das redes sociais</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="3">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 3</p>
+              <h3 class="aula__title">Transtornos de Ansiedade: Farmacologia na Prática</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">TAG, pânico, fobia social, TOC</span>
+              <span class="aula__topic">Paradoxo da piora inicial com ISRS no pânico</span>
+              <span class="aula__topic">Doses maiores no TOC</span>
+              <span class="aula__topic">Benzodiazepínicos: quando sim, quando não</span>
+              <span class="aula__topic">Dependência vs descontinuação</span>
+              <span class="aula__topic">EPR é insubstituível</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="4">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 4</p>
+              <h3 class="aula__title">Transtornos Psicóticos: Farmacologia na Prática</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">Sintomas positivos, negativos e cognitivos</span>
+              <span class="aula__topic">Típicos vs atípicos</span>
+              <span class="aula__topic">Primeiro episódio: janela crítica</span>
+              <span class="aula__topic">Clozapina e psicose refratária</span>
+              <span class="aula__topic">Acatisia vs agitação psicótica</span>
+              <span class="aula__topic">Discinesia tardia e SNM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="5">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 5</p>
+              <h3 class="aula__title">Transtornos do Neurodesenvolvimento</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">TDAH, TEA e Deficiência Intelectual</span>
+              <span class="aula__topic">Estimulantes: formulações e diferenças</span>
+              <span class="aula__topic">Não estimulantes: quando e por quê</span>
+              <span class="aula__topic">TDAH em adultos: diagnóstico tardio</span>
+              <span class="aula__topic">TEA: o que tem e não tem evidência</span>
+              <span class="aula__topic">Mitos sobre Ritalina</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="6">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 6</p>
+              <h3 class="aula__title">Populações Especiais</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">Gestação: risco do não tratamento</span>
+              <span class="aula__topic">Lactação: o que passa para o leite</span>
+              <span class="aula__topic">Idosos: Critérios de Beers e quedas</span>
+              <span class="aula__topic">Comorbidades: cardiopatia, hepatopatia, nefropatia</span>
+              <span class="aula__topic">Depressão pós-parto e psicose puerperal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="aula" data-aula="7">
+        <div class="aula__num"><span class="aula__dot"></span></div>
+        <div class="aula__body">
+          <div class="aula__header">
+            <div>
+              <p class="aula__label">Aula 7</p>
+              <h3 class="aula__title">Casos Clínicos Integradores</h3>
+            </div>
+            <span class="aula__toggle" aria-hidden="true">+</span>
+          </div>
+          <div class="aula__expand">
+            <div class="aula__topics">
+              <span class="aula__topic">Abstinência de benzodiazepínico</span>
+              <span class="aula__topic">Síndrome de descontinuação de antidepressivo</span>
+              <span class="aula__topic">Tentativa de suicídio por ingestão</span>
+              <span class="aula__topic">Sintomas por medicações clínicas</span>
+              <span class="aula__topic">Alcoolismo e transtornos de humor</span>
+              <span class="aula__topic">Depressão no idoso e pseudodemência</span>
+              <span class="aula__topic">Estimulante e piora da ansiedade</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="forwhom" aria-labelledby="forwhom-heading">
+  <div class="container">
+    <p class="sec-label">Para quem é este curso</p>
+    <h2 id="forwhom-heading" class="sec-title">Você vai se identificar.</h2>
+    <div class="forwhom__grid">
+      <div class="forwhom__card">
+        <div class="forwhom__emoji">🧠</div>
+        <h3 class="forwhom__title">Psicólogo clínico em exercício</h3>
+        <p class="forwhom__desc">Você atende pacientes em uso de psicofármacos e quer entender o que está acontecendo farmacologicamente — para monitorar melhor e comunicar com precisão ao psiquiatra.</p>
+      </div>
+      <div class="forwhom__card">
+        <div class="forwhom__emoji">🎓</div>
+        <h3 class="forwhom__title">Estudante de psicologia (últimos anos)</h3>
+        <p class="forwhom__desc">Você está se preparando para a prática clínica e quer chegar formado sabendo o que a faculdade não ensinou: como a farmacoterapia interfere no trabalho do psicólogo.</p>
+      </div>
+      <div class="forwhom__card">
+        <div class="forwhom__emoji">🤝</div>
+        <h3 class="forwhom__title">Psicólogo que trabalha em equipe</h3>
+        <p class="forwhom__desc">Você atua em CAPS, ambulatório, hospital ou clínica multiprofissional e precisa de linguagem clínica comum com o psiquiatra para que o cuidado realmente seja integrado.</p>
+      </div>
+    </div>
+    <div style="margin-top:32px;padding:24px 28px;background:var(--red);border-radius:4px;display:flex;gap:16px;align-items:flex-start;">
+      <span style="font-size:1.2rem;flex-shrink:0;">🚫</span>
+      <div>
+        <p style="font-weight:600;color:white;font-size:0.95rem;margin-bottom:4px;">Este curso não é para você se:</p>
+        <p style="color:rgba(255,255,255,0.8);font-size:0.9rem;">Você busca atalhos, receitas mágicas ou conteúdo sem base científica. O curso é rigoroso — baseado em livros-texto, diretrizes nacionais e internacionais, revisões sistemáticas e periódicos de referência — e não faz concessões à pseudociência.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMATOS -->
+<section id="formatos" class="formats" aria-labelledby="formats-heading">
+  <div class="container">
+    <p class="sec-label">Inscrições</p>
+    <h2 id="formats-heading" class="sec-title">Escolha seu formato.</h2>
+    <p class="sec-sub" style="margin-top:12px;">O conteúdo é o mesmo. A experiência é diferente.</p>
+    <div class="formats__grid">
+
+      <!-- GRAVADO -->
+      <div class="format-card format-card--recorded">
+        <div class="format-card__badge">Disponível agora</div>
+        <div class="format-card__body">
+          <span class="tag-destaque">Acesso imediato</span>
+          <h3 class="format-card__title">Curso gravado<br>no seu ritmo</h3>
+          <p class="format-card__desc">
+            6 aulas gravadas cobrindo os principais temas da psicofarmacologia clínica, com materiais de apoio, guia de referência e certificado de conclusão.
+          </p>
+          <ul class="format-card__features">
+            <li class="format-card__feat">6 aulas gravadas — princípios gerais, humor, ansiedade, psicose, neurodesenvolvimento e populações especiais</li>
+            <li class="format-card__feat">Roteiros de estudo e tabelas clínicas por aula</li>
+            <li class="format-card__feat">Guia de referência clínica (PDF para consulta rápida)</li>
+            <li class="format-card__feat">Acesso por 12 meses na plataforma</li>
+            <li class="format-card__feat">Certificado de conclusão (8 horas)</li>
+          </ul>
+        </div>
+        <div class="format-card__footer">
+          <p class="format-card__price">
+            R$ 397 <small>à vista</small>
+          </p>
+          <p class="format-card__or">ou em até 12× no cartão</p>
+          <!-- Substitua o href pelo link da Hotmart/Kiwify -->
+          <a href="https://hotmart.com/seu-link-aqui" target="_blank" rel="noopener" class="btn btn--forest btn--full">
+            Comprar agora
+          </a>
+        </div>
+      </div>
+
+      <!-- AO VIVO -->
+      <div class="format-card format-card--live">
+        <div class="format-card__badge">Próxima turma</div>
+        <div class="format-card__body">
+          <span class="tag-destaque" style="background:rgba(255,255,255,0.15);color:var(--cream);">Em breve</span>
+          <h3 class="format-card__title">Turma ao vivo<br>com a Ana Elisa</h3>
+          <p class="format-card__desc">
+            10 aulas ao vivo — incluindo a aula de casos clínicos integradores, exclusiva desta modalidade — com interação direta, grupo de estudos e suporte após o curso.
+          </p>
+          <ul class="format-card__features">
+            <li class="format-card__feat">10 aulas ao vivo via Zoom (gravadas para revisão)</li>
+            <li class="format-card__feat">Aula extra de casos clínicos integradores — exclusiva da turma ao vivo</li>
+            <li class="format-card__feat">Interação direta com a professora em cada aula</li>
+            <li class="format-card__feat">Grupo de estudos exclusivo com suporte pós-curso</li>
+            <li class="format-card__feat">Todos os materiais e guia de referência clínica inclusos</li>
+            <li class="format-card__feat">Certificado de conclusão (12 horas)</li>
+          </ul>
+        </div>
+        <div class="format-card__footer">
+          <p class="format-card__price">
+            R$ 697 <small style="color:rgba(239,228,203,0.45);">à vista</small>
+          </p>
+          <p class="format-card__or">ou em até 12× no cartão · Vagas limitadas</p>
+          <!-- Substitua o href pela sua lista de espera / formulário -->
+          <a href="https://wa.me/5548999999999?text=Quero+entrar+na+lista+de+espera+para+a+turma+ao+vivo" target="_blank" rel="noopener" class="btn btn--cream btn--full">
+            Entrar na lista de espera
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testimonials" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <p class="sec-label">O que dizem os alunos</p>
+    <h2 id="testimonials-heading" class="sec-title">De quem já passou por aqui.</h2>
+    <div class="testimonials__grid">
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <p class="testimonial__quote">"Finalmente entendo por que o psiquiatra do meu paciente prescreveu aquilo. Mudou completamente a forma como eu comunico o que observo na sessão."</p>
+        <div class="testimonial__author">
+          <strong>Psicóloga clínica</strong>
+          Florianópolis, SC
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <p class="testimonial__quote">"A aula sobre casos clínicos foi transformadora. Eu já tinha atendido situações parecidas sem saber o que estava acontecendo. Agora saberia o que fazer."</p>
+        <div class="testimonial__author">
+          <strong>Psicóloga em clínica multiprofissional</strong>
+          Curitiba, PR
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="testimonial__stars">★★★★★</div>
+        <p class="testimonial__quote">"O que mais me impressionou foi o rigor científico sem ser inacessível. Aprendi mais sobre psicofarmacologia nesse curso do que em toda a minha pós-graduação."</p>
+        <div class="testimonial__author">
+          <strong>Estudante de psicologia, 9º semestre</strong>
+          São Paulo, SP
+        </div>
+      </div>
+    </div>
+    <p class="testimonials__note">* Depoimentos da primeira turma ao vivo. Substitua por depoimentos reais ao lançar.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" aria-labelledby="faq-heading">
+  <div class="container--narrow">
+    <p class="sec-label">Dúvidas frequentes</p>
+    <h2 id="faq-heading" class="sec-title">Perguntas que a gente recebe.</h2>
+    <div class="faq__list">
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">Preciso ter conhecimento prévio de farmacologia?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>Não. O curso foi construído para psicólogos sem formação em farmacologia. Começamos do zero — mecanismos de ação, conceitos básicos — e avançamos para a aplicação clínica. Se você sabe o que é um neurônio, você consegue acompanhar.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">O curso me autoriza a prescrever medicamentos?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>Não — e esse nunca é o objetivo. Prescrição é ato médico. O curso ensina o que o psicólogo precisa saber para reconhecer, monitorar e comunicar com precisão o que observa na sessão. A fronteira ética é mantida em todo momento.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">O certificado é válido para o CFP?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>O certificado é emitido com carga horária de 8 horas, conteúdo programático detalhado e assinatura da instrutora com CRM e RQE. Pode ser usado para comprovação de educação continuada em currículos e processos seletivos. Para pontuação específica no Sistema de Educação Continuada do CFP, verifique os critérios vigentes no conselho.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">Por quanto tempo tenho acesso ao curso gravado?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>12 meses a partir da data de compra, com acesso completo a todos os vídeos e materiais. As atualizações de conteúdo dentro desse período também são incluídas.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">Qual a diferença real entre o gravado e o ao vivo?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>O curso gravado tem 6 aulas e certificado de 8 horas. A turma ao vivo tem 10 aulas — o mesmo conteúdo das 6 gravadas mais uma aula extra dedicada a casos clínicos integradores, exclusiva desta modalidade — e certificado de 12 horas. Além disso, no ao vivo você interage com a professora em tempo real, participa do grupo de estudos e tem suporte de dúvidas após o curso. Para quem aprende melhor em comunidade e com interação direta, ou precisa de uma carga horária maior no certificado, vale o investimento adicional.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <div class="faq__question">
+          <span class="faq__q-text">A base científica do curso está atualizada?</span>
+          <span class="faq__icon">+</span>
+        </div>
+        <div class="faq__answer">
+          <p>Sim. O curso é construído a partir de múltiplas fontes de evidência: livros-texto de referência em psicofarmacologia (incluindo Stahl's Essential Psychopharmacology), diretrizes nacionais e internacionais atualizadas, consensos de sociedades científicas, revisões sistemáticas, metanálises e artigos publicados em periódicos de alto impacto como The Lancet, JAMA Psychiatry e World Psychiatry. A cada tema, são apresentadas as recomendações mais atuais de cada área — não uma única fonte.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <p class="sec-label" style="color:var(--brown-lt);text-align:center;">Pronto para começar?</p>
+    <h2 class="sec-title">
+      O psicólogo que entende farmacologia<br>
+      <em>atende melhor.</em>
+    </h2>
+    <p class="sec-sub">
+      8 horas. 7 aulas. Base científica sólida.<br>Tudo o que você precisa — nada do que você não precisa.
+    </p>
+    <div class="final-cta__actions">
+      <a href="https://hotmart.com/seu-link-aqui" target="_blank" rel="noopener" class="btn btn--primary">
+        Comprar curso gravado — R$ 397
+      </a>
+      <a href="https://wa.me/5548999999999?text=Quero+entrar+na+lista+de+espera+para+a+turma+ao+vivo" target="_blank" rel="noopener" class="btn btn--ghost">
+        Lista de espera — turma ao vivo
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer__inner">
+      <div>
+        <p class="footer__brand">Drª Ana Elisa Simonetti</p>
+        <p class="footer__brand-sub">Médica Psiquiatra · CRM-SC 22070 · RQE 17502<br>Professora de Psiquiatria — UNESC · @psiqanaelisa</p>
+      </div>
+      <div class="footer__links">
+        <a href="#programa" class="footer__link">Programa do curso</a>
+        <a href="#formatos" class="footer__link">Formatos e preços</a>
+        <a href="https://instagram.com/psiqanaelisa" target="_blank" rel="noopener" class="footer__link">Instagram @psiqanaelisa</a>
+        <!-- <a href="mailto:contato@anaelisasimonetti.com.br" class="footer__link">contato@anaelisasimonetti.com.br</a> -->
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Drª Ana Elisa Simonetti. Todos os direitos reservados.</span>
+      <div class="footer__legal">
+        <a href="#" class="footer__link">Política de privacidade</a>
+        <a href="#" class="footer__link">Termos de uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Accordion: curriculum
+document.querySelectorAll('.aula').forEach(aula => {
+  aula.addEventListener('click', () => {
+    const isOpen = aula.classList.contains('is-open');
+    document.querySelectorAll('.aula').forEach(a => a.classList.remove('is-open'));
+    if (!isOpen) aula.classList.add('is-open');
+  });
+});
+
+// Accordion: FAQ
+document.querySelectorAll('.faq__item').forEach(item => {
+  item.querySelector('.faq__question').addEventListener('click', () => {
+    const isOpen = item.classList.contains('is-open');
+    document.querySelectorAll('.faq__item').forEach(i => i.classList.remove('is-open'));
+    if (!isOpen) item.classList.add('is-open');
+  });
+});
+
+// Scroll-in animation (subtle)
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.pain__item, .forwhom__card, .testimonial, .format-card').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+
+</body>
+</html>
